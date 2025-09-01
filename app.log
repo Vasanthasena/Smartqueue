@@ -1,0 +1,555 @@
+2025-09-01 09:08:39 - Starting SmartQueueApplicationTests using Java 21.0.6 with PID 10844 (started by vasantha.senana in C:\Final_Project\Smart-Queue)
+2025-09-01 09:08:39 - No active profile set, falling back to 1 default profile: "default"
+2025-09-01 09:08:41 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01 09:08:41 - Finished Spring Data repository scanning in 128 ms. Found 6 JPA repository interfaces.
+2025-09-01 09:08:42 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01 09:08:43 - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-01 09:08:43 - HHH000026: Second-level cache disabled
+2025-09-01 09:08:43 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01 09:08:43 - HikariPool-1 - Starting...
+2025-09-01 09:08:44 - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@58d79479
+2025-09-01 09:08:44 - HikariPool-1 - Start completed.
+2025-09-01 09:08:44 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01 09:08:44 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.4
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01 09:08:45 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01 09:08:46 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01 09:08:47 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-01 09:08:49 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01 09:08:50 - Started SmartQueueApplicationTests in 11.607 seconds (process running for 17.56)
+2025-09-01 09:08:50 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01 09:08:50 - HikariPool-1 - Shutdown initiated...
+2025-09-01 09:08:51 - HikariPool-1 - Shutdown completed.
+2025-09-01 09:22:57 - Starting SmartQueueApplication using Java 21.0.6 with PID 6388 (C:\Final_Project\Smart-Queue\target\classes started by vasantha.senana in C:\Final_Project\Smart-Queue)
+2025-09-01 09:22:57 - No active profile set, falling back to 1 default profile: "default"
+2025-09-01 09:22:58 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01 09:22:58 - Finished Spring Data repository scanning in 65 ms. Found 6 JPA repository interfaces.
+2025-09-01 09:22:59 - Tomcat initialized with port 8080 (http)
+2025-09-01 09:22:59 - Starting service [Tomcat]
+2025-09-01 09:22:59 - Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-09-01 09:22:59 - Initializing Spring embedded WebApplicationContext
+2025-09-01 09:22:59 - Root WebApplicationContext: initialization completed in 1330 ms
+2025-09-01 09:22:59 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01 09:22:59 - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-01 09:22:59 - HHH000026: Second-level cache disabled
+2025-09-01 09:22:59 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01 09:22:59 - HikariPool-1 - Starting...
+2025-09-01 09:23:00 - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@65d90b7f
+2025-09-01 09:23:00 - HikariPool-1 - Start completed.
+2025-09-01 09:23:00 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01 09:23:00 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.4
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01 09:23:01 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01 09:23:01 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01 09:23:01 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-01 09:23:02 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01 09:23:02 - Tomcat started on port 8080 (http) with context path '/'
+2025-09-01 09:23:02 - Started SmartQueueApplication in 5.477 seconds (process running for 6.254)
+2025-09-01 09:26:59 - Starting SmartQueueApplicationTests using Java 21.0.6 with PID 13824 (started by vasantha.senana in C:\Final_Project\Smart-Queue)
+2025-09-01 09:26:59 - No active profile set, falling back to 1 default profile: "default"
+2025-09-01 09:27:00 - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-01 09:27:00 - Finished Spring Data repository scanning in 82 ms. Found 6 JPA repository interfaces.
+2025-09-01 09:27:01 - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-01 09:27:01 - HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-09-01 09:27:01 - HHH000026: Second-level cache disabled
+2025-09-01 09:27:01 - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-01 09:27:01 - HikariPool-1 - Starting...
+2025-09-01 09:27:01 - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7d563c13
+2025-09-01 09:27:01 - HikariPool-1 - Start completed.
+2025-09-01 09:27:01 - HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-09-01 09:27:01 - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.4
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-01 09:27:02 - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-01 09:27:03 - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01 09:27:03 - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-09-01 09:27:04 - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-01 09:27:05 - Started SmartQueueApplicationTests in 6.472 seconds (process running for 9.829)
+2025-09-01 09:27:05 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01 09:27:05 - HikariPool-1 - Shutdown initiated...
+2025-09-01 09:27:05 - HikariPool-1 - Shutdown completed.
+2025-09-01 09:31:57 - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-01 09:31:57 - Initializing Servlet 'dispatcherServlet'
+2025-09-01 09:31:57 - Completed initialization in 1 ms
+2025-09-01 09:31:57 - THE METHOD CALLED IS :loginOrg
+2025-09-01 09:31:57 - THE METHOD CALLED IS :checkOrganization
+2025-09-01 09:31:57 - THE METHOD CALLED IS :findByOrgName
+2025-09-01 09:31:59 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:31:59 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:31:59 - THE METHOD CALLED IS :findById
+2025-09-01 09:31:59 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:35:44 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:35:44 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:35:44 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:37:02 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:37:02 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:37:02 - THE METHOD CALLED IS :findAll
+2025-09-01 09:37:06 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:37:06 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:37:06 - THE METHOD CALLED IS :findById
+2025-09-01 09:37:06 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:37:06 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:37:06 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:37:06 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:37:06 - THE METHOD CALLED IS :findById
+2025-09-01 09:37:06 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:37:09 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:37:09 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:37:09 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:37:32 - THE METHOD CALLED IS :checkUser
+2025-09-01 09:37:32 - THE METHOD CALLED IS :checkUser
+2025-09-01 09:37:32 - THE METHOD CALLED IS :findByUMail
+2025-09-01 09:37:35 - THE METHOD CALLED IS :getall
+2025-09-01 09:37:35 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:37:35 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:37:35 - THE METHOD CALLED IS :getPos
+2025-09-01 09:37:35 - THE METHOD CALLED IS :getPos
+2025-09-01 09:37:35 - THE METHOD CALLED IS :getPosition
+2025-09-01 09:37:35 - THE METHOD CALLED IS :getPosition
+2025-09-01 09:37:35 - THE METHOD CALLED IS :findById
+2025-09-01 09:37:35 - THE METHOD CALLED IS :findById
+2025-09-01 09:37:40 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:37:40 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:37:40 - THE METHOD CALLED IS :findAll
+2025-09-01 09:37:46 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:37:46 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:37:46 - THE METHOD CALLED IS :findById
+2025-09-01 09:37:46 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:37:49 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:37:49 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:37:49 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:38:18 - THE METHOD CALLED IS :loginOrg
+2025-09-01 09:38:18 - THE METHOD CALLED IS :checkOrganization
+2025-09-01 09:38:18 - THE METHOD CALLED IS :findByOrgName
+2025-09-01 09:38:20 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:38:20 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:38:20 - THE METHOD CALLED IS :findById
+2025-09-01 09:38:20 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:38:24 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:38:24 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:38:24 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:38:29 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:38:29 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:38:29 - THE METHOD CALLED IS :findById
+2025-09-01 09:38:29 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:38:32 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:38:32 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:38:32 - THE METHOD CALLED IS :findById
+2025-09-01 09:38:32 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:38:36 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:38:36 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:38:36 - THE METHOD CALLED IS :findAll
+2025-09-01 09:38:42 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:38:42 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:38:42 - THE METHOD CALLED IS :findById
+2025-09-01 09:38:42 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:38:53 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:38:53 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:38:53 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:40:17 - THE METHOD CALLED IS :addCounter
+2025-09-01 09:40:17 - THE METHOD CALLED IS :add
+2025-09-01 09:40:17 - THE METHOD CALLED IS :findById
+2025-09-01 09:40:17 - THE METHOD CALLED IS :findById
+2025-09-01 09:40:17 - THE METHOD CALLED IS :save
+2025-09-01 09:40:20 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:40:20 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:40:20 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:10 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:10 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:10 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:11 - THE METHOD CALLED IS :getall
+2025-09-01 09:46:11 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:46:11 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:46:21 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:46:21 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:46:21 - THE METHOD CALLED IS :findAll
+2025-09-01 09:46:24 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:46:24 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:46:24 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:24 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:46:25 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:25 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:25 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:27 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:46:27 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:46:27 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:27 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:46:27 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:27 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:27 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:31 - THE METHOD CALLED IS :book
+2025-09-01 09:46:31 - THE METHOD CALLED IS :bookTkt
+2025-09-01 09:46:31 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:31 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:31 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:31 - THE METHOD CALLED IS :findTopByServices_SIdOrderByPositionDesc
+2025-09-01 09:46:31 - THE METHOD CALLED IS :save
+2025-09-01 09:46:36 - THE METHOD CALLED IS :getall
+2025-09-01 09:46:36 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:46:36 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:46:37 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:46:37 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:46:37 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:37 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:46:38 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:39 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:39 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:47 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:46:47 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:46:47 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:47 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:46:50 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:50 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:50 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:51 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:46:51 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:46:51 - THE METHOD CALLED IS :findById
+2025-09-01 09:46:51 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:46:52 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:52 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:52 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:55 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:55 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:46:55 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:46:56 - THE METHOD CALLED IS :getall
+2025-09-01 09:46:56 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:46:56 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:47:04 - THE METHOD CALLED IS :getall
+2025-09-01 09:47:04 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:47:04 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:47:12 - THE METHOD CALLED IS :getall
+2025-09-01 09:47:12 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:47:12 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:47:20 - THE METHOD CALLED IS :book
+2025-09-01 09:47:20 - THE METHOD CALLED IS :bookTkt
+2025-09-01 09:47:20 - THE METHOD CALLED IS :findById
+2025-09-01 09:47:20 - THE METHOD CALLED IS :findById
+2025-09-01 09:47:20 - THE METHOD CALLED IS :findById
+2025-09-01 09:47:20 - THE METHOD CALLED IS :findTopByServices_SIdOrderByPositionDesc
+2025-09-01 09:47:20 - THE METHOD CALLED IS :save
+2025-09-01 09:47:26 - THE METHOD CALLED IS :getall
+2025-09-01 09:47:26 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:47:26 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:47:32 - THE METHOD CALLED IS :getall
+2025-09-01 09:47:32 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:47:32 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:47:34 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:47:34 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:47:34 - THE METHOD CALLED IS :findById
+2025-09-01 09:47:34 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:47:36 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:47:36 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:47:36 - THE METHOD CALLED IS :findAll
+2025-09-01 09:47:40 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:47:40 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:47:40 - THE METHOD CALLED IS :findById
+2025-09-01 09:47:40 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:47:40 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:47:40 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:47:40 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:47:40 - THE METHOD CALLED IS :findById
+2025-09-01 09:47:40 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:47:43 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:47:43 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:47:43 - THE METHOD CALLED IS :findAll
+2025-09-01 09:47:46 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:47:46 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:47:46 - THE METHOD CALLED IS :findById
+2025-09-01 09:47:46 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:47:46 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:47:46 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:48:52 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:48:52 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:48:52 - THE METHOD CALLED IS :findById
+2025-09-01 09:48:52 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:48:52 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:48:52 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:50:39 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:50:39 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:50:39 - THE METHOD CALLED IS :findById
+2025-09-01 09:50:39 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:50:39 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:50:39 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:50:40 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:50:40 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:50:40 - THE METHOD CALLED IS :findById
+2025-09-01 09:50:40 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:50:40 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:50:40 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:50:49 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:50:49 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:50:49 - THE METHOD CALLED IS :findById
+2025-09-01 09:50:49 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:50:49 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:50:49 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:51:02 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:02 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:02 - THE METHOD CALLED IS :findById
+2025-09-01 09:51:02 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:51:02 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:51:02 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:51:07 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:07 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:07 - THE METHOD CALLED IS :findById
+2025-09-01 09:51:07 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:51:07 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:51:07 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:51:14 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:14 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:14 - THE METHOD CALLED IS :findById
+2025-09-01 09:51:14 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:51:14 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:51:14 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:51:22 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:22 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:22 - THE METHOD CALLED IS :findById
+2025-09-01 09:51:22 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:51:22 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:51:22 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:51:22 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:51:22 - THE METHOD CALLED IS :findById
+2025-09-01 09:51:22 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:51:26 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:51:26 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:51:26 - THE METHOD CALLED IS :findAll
+2025-09-01 09:51:59 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:59 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:51:59 - THE METHOD CALLED IS :findById
+2025-09-01 09:51:59 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:51:59 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:51:59 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:52:03 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:52:03 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:52:03 - THE METHOD CALLED IS :findById
+2025-09-01 09:52:03 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:52:03 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:52:03 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:52:04 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:52:04 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:52:04 - THE METHOD CALLED IS :findById
+2025-09-01 09:52:04 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:52:04 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:52:04 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:52:37 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:52:37 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:52:37 - THE METHOD CALLED IS :findById
+2025-09-01 09:52:37 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:52:37 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:52:37 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 09:55:03 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:55:03 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 09:55:03 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:03 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:55:03 - THE METHOD CALLED IS :findByACode
+2025-09-01 09:55:03 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:55:03 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:55:03 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:03 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:55:06 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:55:06 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 09:55:06 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 09:55:07 - THE METHOD CALLED IS :getall
+2025-09-01 09:55:07 - THE METHOD CALLED IS :getQueue
+2025-09-01 09:55:07 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 09:55:13 - THE METHOD CALLED IS :book
+2025-09-01 09:55:13 - THE METHOD CALLED IS :bookTkt
+2025-09-01 09:55:13 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:13 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:13 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:13 - THE METHOD CALLED IS :findTopByServices_SIdOrderByPositionDesc
+2025-09-01 09:55:13 - THE METHOD CALLED IS :save
+2025-09-01 09:55:22 - THE METHOD CALLED IS :book
+2025-09-01 09:55:22 - THE METHOD CALLED IS :bookTkt
+2025-09-01 09:55:22 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:22 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:22 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:22 - THE METHOD CALLED IS :findTopByServices_SIdOrderByPositionDesc
+2025-09-01 09:55:22 - THE METHOD CALLED IS :save
+2025-09-01 09:55:31 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 09:55:31 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 09:55:31 - THE METHOD CALLED IS :findById
+2025-09-01 09:55:31 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 09:55:50 - Init duration for springdoc-openapi is: 599 ms
+2025-09-01 09:56:36 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:56:36 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 09:56:36 - THE METHOD CALLED IS :findAll
+2025-09-01 10:00:42 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:00:42 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:00:42 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:00:43 - THE METHOD CALLED IS :getall
+2025-09-01 10:00:43 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:00:43 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:01:13 - THE METHOD CALLED IS :getall
+2025-09-01 10:01:13 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:01:13 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:01:54 - THE METHOD CALLED IS :loginOrg
+2025-09-01 10:01:54 - THE METHOD CALLED IS :checkOrganization
+2025-09-01 10:01:54 - THE METHOD CALLED IS :findByOrgName
+2025-09-01 10:01:56 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:01:56 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:01:56 - THE METHOD CALLED IS :findById
+2025-09-01 10:01:56 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:02:08 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:02:08 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:02:08 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:02:29 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 10:02:29 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 10:02:29 - THE METHOD CALLED IS :findAll
+2025-09-01 10:02:33 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 10:02:33 - THE METHOD CALLED IS :checkAdmin
+2025-09-01 10:02:33 - THE METHOD CALLED IS :findById
+2025-09-01 10:02:33 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:02:33 - THE METHOD CALLED IS :findByACode
+2025-09-01 10:02:33 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:02:33 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:02:33 - THE METHOD CALLED IS :findById
+2025-09-01 10:02:33 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:02:54 - THE METHOD CALLED IS :addCounter
+2025-09-01 10:02:54 - THE METHOD CALLED IS :add
+2025-09-01 10:02:54 - THE METHOD CALLED IS :findById
+2025-09-01 10:02:54 - THE METHOD CALLED IS :findById
+2025-09-01 10:02:54 - THE METHOD CALLED IS :save
+2025-09-01 10:02:56 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:02:56 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:02:56 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:02:59 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:02:59 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:02:59 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:03:10 - THE METHOD CALLED IS :getall
+2025-09-01 10:03:10 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:03:10 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:03:32 - THE METHOD CALLED IS :checkUser
+2025-09-01 10:03:32 - THE METHOD CALLED IS :checkUser
+2025-09-01 10:03:32 - THE METHOD CALLED IS :findByUMail
+2025-09-01 10:03:37 - THE METHOD CALLED IS :getall
+2025-09-01 10:03:37 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:03:37 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:03:37 - THE METHOD CALLED IS :getPos
+2025-09-01 10:03:37 - THE METHOD CALLED IS :getPos
+2025-09-01 10:03:37 - THE METHOD CALLED IS :getPosition
+2025-09-01 10:03:37 - THE METHOD CALLED IS :getPosition
+2025-09-01 10:03:37 - THE METHOD CALLED IS :findById
+2025-09-01 10:03:37 - THE METHOD CALLED IS :findById
+2025-09-01 10:03:40 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 10:03:40 - THE METHOD CALLED IS :getAllOrg
+2025-09-01 10:03:40 - THE METHOD CALLED IS :findAll
+2025-09-01 10:03:41 - THE METHOD CALLED IS :getall
+2025-09-01 10:03:41 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:03:41 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:03:43 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:03:43 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:03:43 - THE METHOD CALLED IS :findById
+2025-09-01 10:03:43 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:03:45 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:03:45 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:03:45 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:03:48 - THE METHOD CALLED IS :book
+2025-09-01 10:03:48 - THE METHOD CALLED IS :bookTkt
+2025-09-01 10:03:48 - THE METHOD CALLED IS :findById
+2025-09-01 10:03:48 - THE METHOD CALLED IS :findById
+2025-09-01 10:03:48 - THE METHOD CALLED IS :findById
+2025-09-01 10:03:48 - THE METHOD CALLED IS :findTopByServices_SIdOrderByPositionDesc
+2025-09-01 10:03:48 - THE METHOD CALLED IS :save
+2025-09-01 10:04:34 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:04:34 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:04:34 - THE METHOD CALLED IS :findById
+2025-09-01 10:04:34 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:04:36 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:36 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:36 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:04:37 - THE METHOD CALLED IS :getall
+2025-09-01 10:04:37 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:04:37 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:04:43 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:04:43 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:04:43 - THE METHOD CALLED IS :findById
+2025-09-01 10:04:43 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:04:45 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:45 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:45 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:04:47 - THE METHOD CALLED IS :getall
+2025-09-01 10:04:47 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:04:47 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:04:49 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:04:49 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:04:49 - THE METHOD CALLED IS :findById
+2025-09-01 10:04:49 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:04:51 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:51 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:51 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:04:52 - THE METHOD CALLED IS :getall
+2025-09-01 10:04:52 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:04:52 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:04:53 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:04:53 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:04:53 - THE METHOD CALLED IS :findById
+2025-09-01 10:04:53 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:04:54 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:54 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:04:54 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:04:56 - THE METHOD CALLED IS :getall
+2025-09-01 10:04:56 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:04:56 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:05:03 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:05:03 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:05:03 - THE METHOD CALLED IS :findById
+2025-09-01 10:05:03 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:05:04 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:05:04 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:05:04 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:05:10 - THE METHOD CALLED IS :getall
+2025-09-01 10:05:10 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:05:10 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:05:23 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:05:23 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:05:23 - THE METHOD CALLED IS :findById
+2025-09-01 10:05:23 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:05:26 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:05:26 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:05:26 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:05:33 - THE METHOD CALLED IS :getall
+2025-09-01 10:05:33 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:05:33 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:05:36 - THE METHOD CALLED IS :getAllByOrgId
+2025-09-01 10:05:36 - THE METHOD CALLED IS :getAllServicesByOrgId
+2025-09-01 10:05:36 - THE METHOD CALLED IS :findById
+2025-09-01 10:05:36 - THE METHOD CALLED IS :findByOrg_OrgId
+2025-09-01 10:05:38 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:05:38 - THE METHOD CALLED IS :getCounterBySer
+2025-09-01 10:05:38 - THE METHOD CALLED IS :findByService_SId
+2025-09-01 10:05:39 - THE METHOD CALLED IS :getall
+2025-09-01 10:05:39 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:05:39 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:05:50 - THE METHOD CALLED IS :deleteCounterByName
+2025-09-01 10:05:50 - THE METHOD CALLED IS :deleteByCname
+2025-09-01 10:05:50 - THE METHOD CALLED IS :deleteByCName
+2025-09-01 10:05:50 - SQL Error: 0, SQLState: 23503
+2025-09-01 10:05:50 - ERROR: update or delete on table "counter" violates foreign key constraint "fkrt3i6iym2tu606hhtedurgjob" on table "queue_ticket"
+  Detail: Key (c_id)=(20) is still referenced from table "queue_ticket".
+2025-09-01 10:05:50 - THE METHOD CALLED IS :handleRuntimeException
+2025-09-01 10:06:09 - THE METHOD CALLED IS :getall
+2025-09-01 10:06:09 - THE METHOD CALLED IS :getQueue
+2025-09-01 10:06:09 - THE METHOD CALLED IS :findByServices_SIdOrderByPositionAsc
+2025-09-01 10:06:18 - Application shutdown requested.
+2025-09-01 10:06:18 - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-01 10:06:18 - Graceful shutdown complete
+2025-09-01 10:06:18 - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-01 10:06:18 - HikariPool-1 - Shutdown initiated...
+2025-09-01 10:06:18 - HikariPool-1 - Shutdown completed.
